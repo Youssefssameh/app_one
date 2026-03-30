@@ -1,0 +1,11 @@
+<odoo>
+    <data>
+        <record id="property_menu" model="ir.sequence">
+            <field name="name">Property Sequence</field> 
+            <field name="code">property_seq</field> <!-- Unique code for the sequence -->
+            <field name="prefix">PROP</field> <!-- Prefix for the sequence -->
+            <field name="padding">3</field> <!-- Number of digits -->
+            <field name="number_next">1</field> <!-- Next number to be used -->
+        </record>
+    </data>
+</odoo>
