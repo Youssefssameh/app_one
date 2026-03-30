@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_partner_form_inherit_price" model="ir.ui.view">
+        <field name="name">res.partner.form.inherit.price</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="base.view_partner_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='vat']" position="after">
+                <field name="price" string="Price"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>
