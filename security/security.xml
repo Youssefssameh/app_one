@@ -1,0 +1,27 @@
+<odoo>
+    <record id="property_category" model="ir.module.category">
+        <field name="name">Real Estate</field>
+        <field name="description">Module for managing properties, rentals, and related activities.</field>
+    </record>
+
+    <record id="property_manager_group" model="res.groups">
+        <field name="name">Property Manager</field>
+        <field name="category_id" ref="property_category"/>
+    </record>
+
+    <record id="property_user_group" model="res.groups">
+        <field name="name">Property User</field>
+        <field name="category_id" ref="property_category"/>
+    </record>
+
+    <record id="property_record_rule_by_user" model="ir.rule">
+        <field name="name">Property.by.user</field>
+        <field name="model_id" ref="app_one.model_property"/>
+        <field name="domain_force">[('create_uid','=',user.id)]</field>     
+        <field name="perm_read" eval="1"/>
+        <field name="perm_write" eval="0"/>
+        <field name="perm_create" eval="0"/>    
+        <field name="perm_unlink" eval="0"/>
+    </record>
+    
+</odoo>
